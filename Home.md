@@ -2,6 +2,7 @@ Welcome to the rest_suite wiki!
 
 Simple Example code in NodeJS to instantiate a new NetSuite Object
 ==================================================================
+`
 var prettyjson = require('prettyjson');
 var request = require('request');
 
@@ -22,3 +23,5 @@ var options = {
 request(options, function(error, res, body) {
     console.log(prettyjson.render(body));
 }).end();
+
+`
