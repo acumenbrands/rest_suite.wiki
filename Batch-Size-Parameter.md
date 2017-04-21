@@ -1,6 +1,6 @@
 (im not the author, this is my understanding from reading the code)
 
-Search results in netsuite are generally limited to a maximum of 1000. To get around this rest_suite run a while loop repeatedly requesting results and accumulating them until it has them all, unless...
+Search results in netsuite are generally limited to a maximum of 1000. To get around this rest_suite runs a while loop repeatedly requesting results and accumulating them until it has them all, unless...
 
 This is where batch size comes in, it lets you specify a number greater than 1000 that the searcher will stop at.
 
