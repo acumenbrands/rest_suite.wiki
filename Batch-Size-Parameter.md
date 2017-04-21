@@ -1,4 +1,4 @@
-(mi not the author, this is my understanding from reading the code)
+(im not the author, this is my understanding from reading the code)
 
 Search results in netsuite are generally limited to a maximum of 1000. To get around this rest_suite run a while loop repeatedly requesting results and accumulating them until it has them all, unless...
 
