@@ -1,5 +1,7 @@
 Currently the lower_bound option is part of a code block that adds an extra filter to your filters that checks if  internalIdNumber is greater than lower_bound.
 
+It is automatically increased internally as part of the while loop, starting from what you set it and increasing with each page size of 1000.
+
 It can be made optional if not needed with this patch/pull request:
 https://github.com/acumenbrands/rest_suite/pull/28
 
